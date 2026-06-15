@@ -1,44 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>LearnScroll — Support</title>
-<style>
-  body { font-family: -apple-system, system-ui, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; color: #18181b; line-height: 1.6; }
-  h1 { font-size: 28px; }
-  h2 { font-size: 18px; margin-top: 28px; }
-  a { color: #0F8A5F; }
-  .contact { background: #f4f4f5; padding: 14px 18px; border-radius: 10px; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnScroll — Support</title>
+  <style>
+    :root { --green: #0f8a5f; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1a1a1a; background: #fff; margin: 0;
+      line-height: 1.6; padding: 0;
+    }
+    header {
+      background: var(--green); color: #fff;
+      padding: 48px 24px; text-align: center;
+    }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { margin: 8px 0 0; opacity: .9; }
+    main { max-width: 680px; margin: 0 auto; padding: 32px 24px 64px; }
+    h2 { font-size: 20px; margin-top: 32px; }
+    a { color: var(--green); }
+    .card {
+      border: 1px solid #e6e6e6; border-radius: 12px;
+      padding: 20px 24px; margin-top: 16px; background: #fafafa;
+    }
+    .email { font-size: 18px; font-weight: 600; }
+    footer { text-align: center; color: #888; font-size: 13px; padding: 24px; }
+    details { margin: 12px 0; }
+    summary { font-weight: 600; cursor: pointer; }
+  </style>
 </head>
 <body>
-  <h1>LearnScroll — Support</h1>
-  <p class="contact"><strong>Contact:</strong> <a href="mailto:tugba.duzdar@gmail.com">tugba.duzdar@gmail.com</a><br/>We typically reply within 2–3 business days.</p>
+  <header>
+    <h1>LearnScroll Support</h1>
+    <p>Turn your study materials into short, scrollable lessons.</p>
+  </header>
+  <main>
+    <h2>Contact us</h2>
+    <div class="card">
+      <p>Questions, bug reports, account help, or refund requests — email us and we'll get back to you within 2 business days.</p>
+      <p class="email"><a href="mailto:tugba.duzdar@gmail.com">tugba.duzdar@gmail.com</a></p>
+    </div>
 
-  <h2>What is LearnScroll?</h2>
-  <p>LearnScroll turns your own study materials (PDF, PowerPoint, Word, photos, or text) into short, TikTok-style educational videos you can scroll through to learn and review.</p>
+    <h2>Frequently asked</h2>
 
-  <h2>How do I create videos?</h2>
-  <p>Tap the <strong>+</strong> button, choose a file (or type a topic). The app generates short videos from your material — the first few appear in seconds, the rest fill in as you scroll.</p>
+    <details>
+      <summary>How do I create lessons?</summary>
+      <p>Tap the upload button, choose a PDF, slide deck, document, or images, and LearnScroll's AI turns them into a feed of short lessons. The first batch appears almost instantly; the rest generate as you scroll.</p>
+    </details>
 
-  <h2>Which file types are supported?</h2>
-  <p>PDF, PowerPoint (.pptx), Word (.docx), plain text (.txt), and images (PNG/JPG).</p>
+    <details>
+      <summary>What is Pro and how do I subscribe?</summary>
+      <p>Pro unlocks deep learning mode (many more lessons per material), a higher monthly limit, and an ad-free experience. Subscribe from the paywall (Settings → Go Pro). Subscriptions are billed monthly or yearly and renew automatically until canceled.</p>
+    </details>
 
-  <h2>My file says "couldn't be read."</h2>
-  <p>This usually means the file is image-only (scanned) with no extractable text. Try a clearer photo, a text-based PDF/PowerPoint, or type the topic manually.</p>
+    <details>
+      <summary>How do I cancel my subscription?</summary>
+      <p>Subscriptions are managed by Apple. Open the iOS <strong>Settings app → your name → Subscriptions → LearnScroll</strong>, then tap Cancel. Your Pro access remains active until the end of the current billing period.</p>
+    </details>
 
-  <h2>Reminders / theme / account</h2>
-  <ul>
-    <li>Reminders: <strong>You → Settings → Hatırlatıcı</strong>.</li>
-    <li>Light/dark theme: <strong>You → Settings → Tema</strong>.</li>
-    <li>Delete account: <strong>You → Settings → "Hesabı sil"</strong> (permanently deletes your account and data).</li>
-  </ul>
+    <details>
+      <summary>How do I restore a purchase?</summary>
+      <p>On the paywall screen, tap <strong>Restore</strong>. Make sure you're signed in to the same Apple ID used for the original purchase.</p>
+    </details>
 
-  <h2>Subscriptions</h2>
-  <p>Manage or cancel your subscription in iOS <strong>Settings → [your name] → Subscriptions</strong>.</p>
+    <details>
+      <summary>How do I delete my account and data?</summary>
+      <p>In the app, go to <strong>Settings → Delete account</strong>. This permanently removes your account, uploaded materials, and generated lessons. You can also email us to request deletion.</p>
+    </details>
 
-  <h2>Privacy</h2>
-  <p>See our <a href="./privacy.html">Privacy Policy</a>.</p>
+    <h2>Privacy</h2>
+    <p>Read our <a href="./privacy.html">Privacy Policy</a>.</p>
+  </main>
+  <footer>
+    © LearnScroll. All rights reserved.
+  </footer>
 </body>
 </html>
